@@ -3,6 +3,9 @@
 ## Description
 This is a course from the Oracle Next Education Program ONE G8.
 
+Source repository:
+https://github.com/alura-es-cursos/2145-data-science-probando-relaciones-con-regresion-lineal 
+
 ## Table of Contents
 - [Installation](#installation)
 - [Usage](#usage)
